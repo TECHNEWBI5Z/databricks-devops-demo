@@ -1,0 +1,13 @@
+resources:
+  jobs:
+    support_ticket_job:
+      name: support-ticket-lab03
+      performance_target: STANDARD
+
+      tags:
+        aidevkit_project: ai-dev-kit
+
+      tasks:
+        - task_key: count_tickets
+          notebook_task:
+            notebook_path: ../support_ticket_lab03.ipynb
